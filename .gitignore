@@ -1,0 +1,10 @@
+.pio/
+firmware.bin
+__pycache__/
+*.pyc
+*.pyo
+.pioenvs/
+.piolibdeps/
+release_info.json
+.DS_Store
+Thumbs.db

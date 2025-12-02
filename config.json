@@ -1,0 +1,22 @@
+{
+  "wifi": {
+    "ssid": "Airbox-331a",
+    "password": "ZDXY2bjRwEDt"
+  },
+  "ota_server": {
+    "ip": "192.168.1.84",
+    "port": 8000,
+    "secret": "MaCleSecreteOTA123!"
+  },
+  "github": {
+    "user": "khaoullaaa",
+    "repo": "esp8266_ota_system",
+    "branch": "main",
+    "token": ""
+  },
+  "settings": {
+    "check_interval": 30000,
+    "github_check_interval": 300000,
+    "version": "1.0.0"
+  }
+}
